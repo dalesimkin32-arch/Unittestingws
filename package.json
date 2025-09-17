@@ -1,0 +1,23 @@
+{
+  "name": "unittestingws",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dalesimkin32-arch/Unittestingws.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dalesimkin32-arch/Unittestingws/issues"
+  },
+  "homepage": "https://github.com/dalesimkin32-arch/Unittestingws#readme",
+  "dependencies": {
+    "vitest": "^3.2.4"
+  }
+}
